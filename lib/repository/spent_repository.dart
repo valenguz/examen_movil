@@ -50,7 +50,7 @@ class SpentRepository {
     AppLogger.info('Intentando crear gasto localmente');
 
     final localExpense = SpentModel(
-      id: null,
+      id: const Uuid().v4(),
       name: name,
       amount: amount,
       date: DateTime.now(),
